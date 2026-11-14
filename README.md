@@ -11,7 +11,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-backend-4f7d4a)
 ![License](https://img.shields.io/badge/license-MIT-56636e)
 
-[How it works](HOW_IT_WORKS.md) · [Project report](PROJECT_REPORT.md) · [Usage guide](USAGE.md) · [Results](eval/results.md)
+[Case study](https://manjuv03.github.io/Personalized-AI-Assistant-with-Contextual-Recall/case-study/) · [How it works](HOW_IT_WORKS.md) · [Project report](PROJECT_REPORT.md) · [Usage guide](USAGE.md) · [Results](eval/results.md)
 
 </div>
 
@@ -269,6 +269,8 @@ app/
   static/index.html   Web UI
 eval/                 Personas, scoring and the evaluation runner
 tests/                Offline tests (no API key needed)
+case-study/index.html Visual case study (served with GitHub Pages)
+assets/screenshots/   App screenshots used in the README and case study
 HOW_IT_WORKS.md       Full guide to the concepts and code
 PROJECT_REPORT.md     Why it was built, design, results and lessons
 USAGE.md              Running, updating and troubleshooting
@@ -295,6 +297,7 @@ python -m pytest
 
 | Read this | If you want to |
 |---|---|
+| [Case study](https://manjuv03.github.io/Personalized-AI-Assistant-with-Contextual-Recall/case-study/) ([source](case-study/index.html)) | See the project as a visual write-up, with screenshots, results and an interactive ranking demo |
 | [HOW_IT_WORKS.md](HOW_IT_WORKS.md) | Understand the concepts, technologies and code well enough to build it yourself |
 | [PROJECT_REPORT.md](PROJECT_REPORT.md) | See why it was built, the design, results and lessons learned |
 | [USAGE.md](USAGE.md) | Run, update and troubleshoot it on macOS |
