@@ -110,6 +110,8 @@ Restart the server after editing `.env`.
 
 ## Put it online (optional)
 
+The full guide is in [DEPLOY.md](DEPLOY.md). In short:
+
 The repo includes a `Dockerfile` and `render.yaml` for a free [Render](https://render.com) web service. It uses Gemini for both chat and embeddings, so no PyTorch is installed and it fits the free 512 MB limit.
 
 1. Sign in at render.com with your GitHub account.

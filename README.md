@@ -300,7 +300,8 @@ python -m pytest
 | [Case study](https://manjuv03.github.io/Personalized-AI-Assistant-with-Contextual-Recall/case-study/) ([source](case-study/index.html)) | See the project as a visual write-up, with screenshots, results and an interactive ranking demo |
 | [HOW_IT_WORKS.md](HOW_IT_WORKS.md) | Understand the concepts, technologies and code well enough to build it yourself |
 | [PROJECT_REPORT.md](PROJECT_REPORT.md) | See why it was built, the design, results and lessons learned |
-| [USAGE.md](USAGE.md) | Run, update and troubleshoot it on macOS, or put it online on Render |
+| [USAGE.md](USAGE.md) | Run, update and troubleshoot it on macOS |
+| [DEPLOY.md](DEPLOY.md) | Put it online on Render with an access code, and publish the case study on GitHub Pages |
 
 ## Roadmap
 
