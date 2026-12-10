@@ -15,7 +15,7 @@
 
 </div>
 
-<sub align="center">The live demo is on Render's free plan: it asks for an access code, sleeps when idle (the first load can take about a minute), and forgets chats on restart. See [DEPLOY.md](DEPLOY.md).</sub>
+<sub align="center">The live demo is on Render's free plan: the access code is `assistant`, it sleeps when idle (the first load can take about a minute), and forgets chats on restart. See [DEPLOY.md](DEPLOY.md).</sub>
 
 ---
 
