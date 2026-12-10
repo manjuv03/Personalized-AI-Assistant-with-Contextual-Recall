@@ -44,6 +44,13 @@ When `ACCESS_CODE` is set, every route that reads or changes data needs the head
 
 Without it, anyone with the link could use up your free Gemini quota (500 requests a day), so do not remove it on a public link.
 
+### The code is public in this repo
+
+The repo is public, so anyone who reads the README can use the demo with your Gemini key. If the link spreads, strangers could use up the 500 free requests a day, and the demo would stop working for the people you want to see it, such as recruiters. You can close that gap at any time by changing the code:
+
+1. In Render, open **Environment**, edit `ACCESS_CODE`, then save. Render restarts the service with the new code.
+2. Remove the code from `README.md` and this file, then share it in your CV or application messages instead.
+
 ## 4. Things to expect on the free plan
 
 - **Sleeping:** after about 15 minutes without visitors the service sleeps. The next visit takes up to a minute to wake it.
