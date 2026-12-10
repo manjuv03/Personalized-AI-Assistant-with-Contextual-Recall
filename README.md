@@ -11,9 +11,11 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-backend-4f7d4a)
 ![License](https://img.shields.io/badge/license-MIT-56636e)
 
-[Case study](https://manjuv03.github.io/Personalized-AI-Assistant-with-Contextual-Recall/case-study/) · [How it works](HOW_IT_WORKS.md) · [Project report](PROJECT_REPORT.md) · [Usage guide](USAGE.md) · [Results](eval/results.md)
+[Live demo](https://contextual-recall.onrender.com) · [Case study](https://manjuv03.github.io/Personalized-AI-Assistant-with-Contextual-Recall/case-study/) · [How it works](HOW_IT_WORKS.md) · [Project report](PROJECT_REPORT.md) · [Usage guide](USAGE.md) · [Results](eval/results.md)
 
 </div>
+
+<sub align="center">The live demo is on Render's free plan: it asks for an access code, sleeps when idle (the first load can take about a minute), and forgets chats on restart. See [DEPLOY.md](DEPLOY.md).</sub>
 
 ---
 
