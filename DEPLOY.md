@@ -2,6 +2,8 @@
 
 The app runs on your own computer by default (see [USAGE.md](USAGE.md)). This guide puts a copy on the internet so other people can try it, and also publishes the case-study page. Both are optional and free.
 
+**Live demo:** https://contextual-recall.onrender.com (access code: `assistant`)
+
 GitHub can only host static pages, so there are two separate parts:
 
 | Part | Where it lives | What it is |
