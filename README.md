@@ -300,7 +300,7 @@ python -m pytest
 | [Case study](https://manjuv03.github.io/Personalized-AI-Assistant-with-Contextual-Recall/case-study/) ([source](case-study/index.html)) | See the project as a visual write-up, with screenshots, results and an interactive ranking demo |
 | [HOW_IT_WORKS.md](HOW_IT_WORKS.md) | Understand the concepts, technologies and code well enough to build it yourself |
 | [PROJECT_REPORT.md](PROJECT_REPORT.md) | See why it was built, the design, results and lessons learned |
-| [USAGE.md](USAGE.md) | Run, update and troubleshoot it on macOS |
+| [USAGE.md](USAGE.md) | Run, update and troubleshoot it on macOS, or put it online on Render |
 
 ## Roadmap
 
@@ -308,6 +308,7 @@ python -m pytest
 - [x] Streaming replies over Server-Sent Events
 - [x] Saved conversations that survive restarts (SQLite checkpointer)
 - [x] Add, edit, search, filter and export memories in the UI
+- [x] Optional access code and a Docker/Render setup for hosting it online
 - [ ] Larger evaluation with an LLM judge, including tool use
 - [ ] Memory decay and merging of related facts
 

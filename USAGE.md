@@ -103,9 +103,26 @@ Run it in a second Terminal window while nothing else is using the model. It tak
 | `MAX_TOOL_ROUNDS` | Most rounds of tool calls per message before it must answer (default 3) |
 | `CHECKPOINT_PATH` | Where chats are saved (default `data/threads.sqlite`); `:memory:` forgets them on restart |
 | `EMBEDDING_PROVIDER` | `huggingface` (local, free) or `gemini` / `openai` (hosted, smaller install) |
+| `ACCESS_CODE` | If set, the page asks for this code once and every data route needs it. Leave empty on your own Mac. |
 | `KEEP_RECENT_MESSAGES` | Messages kept word for word; older ones are summarised once the thread reaches twice this |
 
 Restart the server after editing `.env`.
+
+## Put it online (optional)
+
+The repo includes a `Dockerfile` and `render.yaml` for a free [Render](https://render.com) web service. It uses Gemini for both chat and embeddings, so no PyTorch is installed and it fits the free 512 MB limit.
+
+1. Sign in at render.com with your GitHub account.
+2. Choose **New → Blueprint** and select this repository. Render reads `render.yaml`.
+3. When asked, fill in the two values that are kept out of GitHub: `GOOGLE_API_KEY` (your Gemini key) and `ACCESS_CODE` (any phrase you choose).
+4. Click **Apply**. The first build takes a few minutes. Render then gives you a link ending in `onrender.com`.
+5. Open the link. The page asks for the access code once, then works as normal.
+
+Things to know:
+
+- Without the code, nobody can chat or read memories, so strangers cannot use up your free Gemini quota. Only give the code to people you trust.
+- The free plan sleeps after about 15 minutes without visitors, so the first load takes up to a minute. Chats and memories saved on the server are lost on each restart or redeploy. A paid plan with a disk keeps them.
+- Memories made with the local model (MiniLM) cannot be reused online, because the two embedding models produce different vectors. The online copy starts empty.
 
 ## Fixing common problems
 

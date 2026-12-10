@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import hmac
 import json
 import logging
+import os
 import threading
 from contextlib import asynccontextmanager
 from functools import lru_cache
@@ -39,6 +41,21 @@ async def lifespan(_: FastAPI):
 
 app = FastAPI(title="Personalised AI Assistant with Contextual Recall", version="1.0.0", lifespan=lifespan)
 app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
+
+
+OPEN_PATHS = {"/", "/health", "/favicon.ico"}
+
+
+@app.middleware("http")
+async def require_access_code(request: Request, call_next):
+    """If ACCESS_CODE is set, every data route needs the matching X-Access-Code header."""
+    code = os.environ.get("ACCESS_CODE", "")
+    path = request.url.path
+    if code and request.method != "OPTIONS" and path not in OPEN_PATHS and not path.startswith("/static"):
+        given = request.headers.get("x-access-code", "")
+        if not hmac.compare_digest(given.encode(), code.encode()):
+            return JSONResponse(status_code=401, content={"detail": "Access code needed"})
+    return await call_next(request)
 
 
 @app.exception_handler(ModelBusyError)

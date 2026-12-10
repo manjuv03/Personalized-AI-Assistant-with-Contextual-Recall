@@ -246,6 +246,21 @@
 
 <script>
 const $ = (id) => document.getElementById(id);
+
+// If the server has an access code, send it with every request and ask for it once when it is missing or wrong.
+const rawFetch = window.fetch.bind(window);
+window.fetch = async (url, opts = {}) => {
+  const send = () => {
+    let code = ""; try { code = localStorage.getItem("cr-access") || ""; } catch (_) {}
+    return rawFetch(url, { ...opts, headers: { ...(opts.headers || {}), "X-Access-Code": code } });
+  };
+  let res = await send();
+  if (res.status === 401) {
+    const entered = window.prompt("This demo needs an access code:");
+    if (entered) { try { localStorage.setItem("cr-access", entered.trim()); } catch (_) {} res = await send(); }
+  }
+  return res;
+};
 const CATS = ["profile", "preference", "goal", "project", "other"];
 const css = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 const catColor = (c) => css(`--cat-${CATS.includes(c) ? c : "other"}`);

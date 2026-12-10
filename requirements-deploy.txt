@@ -1,0 +1,10 @@
+# Slim set for hosting (Gemini for chat and embeddings, so no PyTorch is needed).
+langchain-core>=0.3
+langgraph>=0.4
+langgraph-checkpoint-sqlite>=2.0
+langchain-google-genai>=2.0
+chromadb>=0.5
+numpy>=1.26
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7
